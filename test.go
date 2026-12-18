@@ -2,7 +2,7 @@
 // a friendlier and more intuitive API.
 //
 // Simple tests become trivial and test provides mechanisms for adding useful context to test failures.
-package test // import "go.followtheprocess.codes/test"
+package test
 
 import (
 	"bytes"
